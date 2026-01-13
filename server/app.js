@@ -86,7 +86,6 @@ let products = [
       "Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.",
   },
 ];
-
 const app = express();
 const port = 4001;
 
